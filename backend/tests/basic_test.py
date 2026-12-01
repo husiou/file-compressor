@@ -1,5 +1,4 @@
 from unittest import TestCase
-
 from huffman_coding import HuffmanCoding
 from huffman_node import HuffmanNode
 
