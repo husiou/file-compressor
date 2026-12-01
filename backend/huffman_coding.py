@@ -45,4 +45,3 @@ class HuffmanCoding:
     @staticmethod
     def _get_char_codes(huffman_tree_root:HuffmanNode)->Dict:
         return
-    
